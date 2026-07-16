@@ -55,7 +55,7 @@ export default function ContactPage() {
           Click the button below to open your email client with a pre-filled message.
         </p>
         <a
-          href={`mailto:${siteConfig.contactEmail}?subject=WebSEO Tools - Inquiry&body=Hello,%0D%0A%0D%0A`}
+          href={`mailto:${siteConfig.contactEmail}?subject=${encodeURIComponent(`${siteConfig.name} - Inquiry`)}&body=Hello,%0D%0A%0D%0A`}
           className="mt-6 inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-indigo-600 px-6 text-sm font-medium text-white shadow-sm hover:bg-indigo-700"
         >
           <Mail className="h-4 w-4" />

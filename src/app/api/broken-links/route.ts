@@ -16,7 +16,7 @@ async function checkLink(url: string): Promise<LinkResult> {
       method: "HEAD",
       signal: controller.signal,
       redirect: "follow",
-      headers: { "User-Agent": "WebSEO-Tools-LinkChecker/1.0" },
+      headers: { "User-Agent": "CS-Web-SEO-Tools-LinkChecker/1.0" },
     });
 
     clearTimeout(timeout);
@@ -35,7 +35,7 @@ async function checkLink(url: string): Promise<LinkResult> {
         method: "GET",
         signal: controller.signal,
         redirect: "follow",
-        headers: { "User-Agent": "WebSEO-Tools-LinkChecker/1.0" },
+        headers: { "User-Agent": "CS-Web-SEO-Tools-LinkChecker/1.0" },
       });
 
       clearTimeout(timeout);
@@ -98,7 +98,7 @@ export async function POST(request: NextRequest) {
     }
 
     const response = await fetch(parsedUrl.href, {
-      headers: { "User-Agent": "WebSEO-Tools-LinkChecker/1.0" },
+      headers: { "User-Agent": "CS-Web-SEO-Tools-LinkChecker/1.0" },
       signal: AbortSignal.timeout(15000),
     });
 

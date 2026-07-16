@@ -1,4 +1,4 @@
-# WebSEO Tools
+# CS Web SEO Tools
 
 A professional Next.js web application providing free Web & SEO tools.
 

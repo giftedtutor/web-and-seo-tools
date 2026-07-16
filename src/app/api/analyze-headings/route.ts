@@ -70,7 +70,7 @@ export async function POST(request: NextRequest) {
     }
 
     const response = await fetch(parsedUrl.href, {
-      headers: { "User-Agent": "WebSEO-Tools-HeadingAnalyzer/1.0" },
+      headers: { "User-Agent": "CS-Web-SEO-Tools-HeadingAnalyzer/1.0" },
       signal: AbortSignal.timeout(15000),
     });
 

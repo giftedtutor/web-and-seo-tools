@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { cn } from "@/lib/utils";
+import { siteConfig } from "@/lib/site-config";
 
 export function Logo({ className }: { className?: string }) {
   return (
@@ -30,12 +31,13 @@ export function Logo({ className }: { className?: string }) {
       </div>
       <div className="flex flex-col leading-none">
         <span className="text-lg font-bold tracking-tight text-slate-900">
-          Web<span className="text-indigo-600">SEO</span>
+          <span className="text-indigo-600">CS</span> Web SEO
         </span>
         <span className="text-[10px] font-medium uppercase tracking-[0.2em] text-slate-400">
           Tools
         </span>
       </div>
+      <span className="sr-only">{siteConfig.name}</span>
     </Link>
   );
 }

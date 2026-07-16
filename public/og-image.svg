@@ -9,7 +9,7 @@
   </defs>
   <path d="M90 152L120 92L150 152H90Z" stroke="white" stroke-width="4" stroke-linejoin="round"/>
   <circle cx="120" cy="132" r="5" fill="white"/>
-  <text x="210" y="145" font-family="system-ui, sans-serif" font-size="64" font-weight="700" fill="white">Web<tspan fill="#818CF8">SEO</tspan> Tools</text>
+  <text x="210" y="145" font-family="system-ui, sans-serif" font-size="56" font-weight="700" fill="white"><tspan fill="#818CF8">CS</tspan> Web SEO Tools</text>
   <text x="210" y="210" font-family="system-ui, sans-serif" font-size="28" fill="#94A3B8">Professional Web &amp; SEO Utilities  Free Forever</text>
   <rect x="210" y="260" width="180" height="48" rx="12" fill="#4F46E5"/>
   <text x="240" y="292" font-family="system-ui, sans-serif" font-size="20" font-weight="600" fill="white">12+ Free Tools</text>

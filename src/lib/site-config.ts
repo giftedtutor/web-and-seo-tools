@@ -1,11 +1,11 @@
 export const siteConfig = {
-  name: "WebSEO Tools",
+  name: "CS Web SEO Tools",
   tagline: "Professional Web & SEO Utilities",
   description:
     "Free professional web and SEO tools for keyword research, meta tags, sitemaps, robots.txt, schema markup, Open Graph, broken link checking, domain age lookup, and more.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://webseo-tools.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://cs-web-seo-tools.com",
   contactEmail: "thecodesplitters@gmail.com",
-  author: "WebSEO Tools",
+  author: "CS Web SEO Tools",
   keywords: [
     "SEO tools",
     "web tools",
@@ -21,7 +21,7 @@ export const siteConfig = {
     "free SEO utilities",
   ],
   social: {
-    twitter: "@webseotools",
+    twitter: "@cswebseotools",
   },
   adsense: {
     clientId: process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-XXXXXXXXXXXXXXXX",

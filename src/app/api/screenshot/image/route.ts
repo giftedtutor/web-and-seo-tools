@@ -15,7 +15,7 @@ async function fetchScreenshotBuffer(url: string): Promise<ArrayBuffer> {
   for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
     const response = await fetch(mshotsUrl, {
       headers: {
-        "User-Agent": "Mozilla/5.0 (compatible; WebSEO-Tools/1.0)",
+        "User-Agent": "Mozilla/5.0 (compatible; CS-Web-SEO-Tools/1.0)",
         Accept: "image/*",
       },
       cache: "no-store",
