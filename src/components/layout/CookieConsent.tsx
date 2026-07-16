@@ -34,11 +34,11 @@ export function CookieConsent() {
             We use cookies for analytics and personalized advertising through
             Google AdSense. You can accept all cookies, or decline non-essential
             ones. Read our{" "}
-            <Link href="/privacy" className="text-indigo-600 hover:underline">
+            <Link href="/privacy" className="text-indigo-700 underline hover:text-indigo-800">
               Privacy Policy
             </Link>{" "}
             and{" "}
-            <Link href="/cookies" className="text-indigo-600 hover:underline">
+            <Link href="/cookies" className="text-indigo-700 underline hover:text-indigo-800">
               Cookie Policy
             </Link>
             .

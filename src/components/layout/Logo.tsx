@@ -33,7 +33,7 @@ export function Logo({ className }: { className?: string }) {
         <span className="text-lg font-bold tracking-tight text-slate-900">
           <span className="text-indigo-600">CS</span> Web SEO
         </span>
-        <span className="text-[10px] font-medium uppercase tracking-[0.2em] text-slate-400">
+        <span className="text-[10px] font-medium uppercase tracking-[0.2em] text-slate-500">
           Tools
         </span>
       </div>

@@ -6,7 +6,7 @@ import {
   Zap,
   Search,
 } from "lucide-react";
-import { AdPlacement } from "@/components/ads/AdPlacement";
+import { LazyAdPlacement } from "@/components/layout/ClientDeferred";
 import { getFeaturedTools, tools } from "@/data/tools";
 import { siteConfig } from "@/lib/site-config";
 
@@ -50,7 +50,9 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="mt-16 grid gap-6 sm:grid-cols-3">
+          <div className="mt-16">
+            <h2 className="sr-only">Why choose CS Web SEO Tools</h2>
+            <div className="grid gap-6 sm:grid-cols-3">
             {[
               {
                 icon: Zap,
@@ -75,16 +77,17 @@ export default function HomePage() {
                 <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-50">
                   <feature.icon className="h-5 w-5 text-indigo-600" />
                 </div>
-                <h3 className="font-semibold text-slate-900">{feature.title}</h3>
+                <p className="font-semibold text-slate-900">{feature.title}</p>
                 <p className="mt-2 text-sm text-slate-500">{feature.desc}</p>
               </div>
             ))}
+            </div>
           </div>
         </div>
       </section>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <AdPlacement slot="horizontal" />
+        <LazyAdPlacement slot="horizontal" />
       </div>
 
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
@@ -101,7 +104,7 @@ export default function HomePage() {
             href="/tools"
             className="text-sm font-medium text-indigo-600 hover:text-indigo-700"
           >
-            View all {tools.length} tools →
+            View all {tools.length} tools
           </Link>
         </div>
 

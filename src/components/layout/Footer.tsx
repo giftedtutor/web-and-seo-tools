@@ -108,20 +108,20 @@ export function Footer() {
         </div>
 
         <div className="mt-12 space-y-3 border-t border-slate-200 pt-8">
-          <p className="text-center text-xs leading-relaxed text-slate-400">
+          <p className="text-center text-xs leading-relaxed text-slate-500">
             This website uses Google AdSense to display advertisements. Ads help keep
             our tools free. Learn more in our{" "}
-            <Link href="/privacy" className="text-indigo-600 hover:underline">
+            <Link href="/privacy" className="text-indigo-700 underline hover:text-indigo-800">
               Privacy Policy
             </Link>{" "}
             and{" "}
-            <Link href="/disclaimer" className="text-indigo-600 hover:underline">
+            <Link href="/disclaimer" className="text-indigo-700 underline hover:text-indigo-800">
               Disclaimer
             </Link>
             .
           </p>
           <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
-            <p className="text-sm text-slate-500">
+            <p className="text-sm text-slate-600">
               © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
             </p>
             <p className="text-xs text-slate-400">
