@@ -124,7 +124,7 @@ export function Footer() {
             <p className="text-sm text-slate-600">
               © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
             </p>
-            <p className="text-xs text-slate-400">
+            <p className="text-xs text-slate-500">
               Free web & SEO utilities for marketers, developers, and site owners.
             </p>
           </div>
