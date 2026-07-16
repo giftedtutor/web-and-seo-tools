@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# WebSEO Tools
+
+A professional Next.js web application providing free Web & SEO tools.
+
+## Features
+
+- **12+ SEO & Web Tools** — Keyword research, meta tags, sitemaps, robots.txt, schema markup, Open Graph, screenshots, broken link checker, domain age, and more
+- **Full SEO Optimization** — Open Graph, Twitter Cards, JSON-LD structured data, sitemap.xml, robots.txt
+- **Google AdSense Ready** — Privacy policy, terms of service, cookie consent, ads.txt
+- **Fully Responsive** — Mobile-first design with elegant indigo/violet theme
+- **Professional UI** — Custom logo, header, footer, and tool layouts
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment Variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Create a `.env.local` file:
 
-## Learn More
+```env
+NEXT_PUBLIC_SITE_URL=https://yourdomain.com
+NEXT_PUBLIC_ADSENSE_CLIENT=ca-pub-XXXXXXXXXXXXXXXX
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Tools Included
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Tool | Description |
+|------|-------------|
+| Keyword Research | Generate related keyword ideas |
+| Meta Tag Generator | Create SEO meta tags |
+| Sitemap Generator | Build XML sitemaps |
+| Robots.txt Generator | Configure crawl rules |
+| Schema Generator | JSON-LD structured data |
+| Open Graph Generator | Social media meta tags |
+| Website Screenshot | Capture page previews |
+| Broken Link Checker | Find dead links on pages |
+| Domain Age Checker | WHOIS/RDAP domain lookup |
+| Word Counter | Content length analysis |
+| URL Encoder/Decoder | Encode/decode URLs |
+| Heading Analyzer | H1–H6 structure audit |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Contact
 
-## Deploy on Vercel
+thecodesplitters@gmail.com
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
