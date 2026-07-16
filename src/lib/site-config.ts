@@ -3,7 +3,7 @@ export const siteConfig = {
   tagline: "Professional Web & SEO Utilities",
   description:
     "Free professional web and SEO tools for keyword research, meta tags, sitemaps, robots.txt, schema markup, Open Graph, broken link checking, domain age lookup, and more.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://cs-web-seo-tools.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://free-seo-tools.thecodesplitter.com",
   contactEmail: "thecodesplitters@gmail.com",
   author: "CS Web SEO Tools",
   keywords: [
